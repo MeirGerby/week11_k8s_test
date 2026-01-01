@@ -23,5 +23,6 @@
 ------------------------------
         docker commands 
 ------------------------------
+ docker build -t streamlit
 
  
