@@ -19,6 +19,8 @@
  git checkout -b pod
  git checkout -b service
  git checkout -b screenshot 
+  git add .
+  git commit -m "add screenshot"
 
 ------------------------------
         docker commands 
