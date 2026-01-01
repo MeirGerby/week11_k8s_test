@@ -1,0 +1,11 @@
+apiVersion: v1 
+kind: Pod 
+metadata:
+  name: 
+    streamlit-pod
+spec:
+  containers:
+  - name: streamlit_contnainer 
+    image: streamlit:latest 
+    ports:
+    - port: 8080 
