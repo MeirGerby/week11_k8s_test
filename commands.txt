@@ -1,2 +1,21 @@
+------------------------------
+    kubernetes commands 
+------------------------------
 minikube start
-minikube status
+minikube status 
+
+------------------------------
+        git commands 
+------------------------------ 
+
+git init
+git remote add 
+git branch -M main 
+git push origin main 
+
+git checkout -b dockerfile
+git checkout -b commands
+git checkout -b pod
+git checkout -b service
+git checkout -b screenshot
+ 
